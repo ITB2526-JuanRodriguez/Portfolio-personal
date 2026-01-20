@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Juan Carlos Rodriguez</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Juan Carlos Rodriguez</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="proyectos.html">Todos los Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <main>
+        <section id="sobre-mi">
+            <div class="presentacion">
+                <img src="img/unnamed (2).jpg" alt="Foto de Juan Carlos Rodriguez" class="foto-perfil">
+                
+                <div class="texto-presentacion">
+                    <h1>Hola, soy Juan Carlos Rodriguez</h1>
+                    <p>
+                        Estudiante de ASIX apasionado por la tecnología, la administración de sistemas 
+                        y el desarrollo web. Bienvenido a mi portafolio personal.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="destacados">
+            <h2>Proyectos Destacados</h2>
+            
+            <article class="card">
+                <img src="img/image.png" alt="Web Corporativa">
+                <h3>Proyecto 1: NeonLanding Pro</h3>
+                <p>Landing page futiista con estatetica neón/glassmorphism para presentar servicios o producto, con secciones claras (hero, beneficios, CTA) y animaciones suaves.</p>
+                <a href="detalle1.html" class="boton">Ver más detalles</a>
+            </article>
+
+            <article class="card">
+                <img src="img/image2.png" alt="Script Linux">
+                <h3>Proyecto 2: HoloDashboard Lite</h3>
+                <p>Panel de proyecto mas buscador para listar proyectos con buscador en tiempo real, contador de resultados y sitch de tema "Neon ON/OFF".</p>
+                <a href="detalle2.html" class="boton">Ver más detalles</a>
+            </article>
+        </section>
+
+        <aside id="contacto">
+            <h2>Contacta conmigo</h2>
+            <form id="miFormulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" pattern="[A-Za-z ]+" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> - Desarrollado por Juan Carlos Rodriguez</p>
+        <div class="socials">
+            <a href="#">GitHub</a> | <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

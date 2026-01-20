@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Juan</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Juan Carlos Rodriguez</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="proyectos.html">Todos los Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  <main>
+        <section>
+            <h1>Proyecto: HoloDashboard Lite</h1>
+            <p><strong>Fecha:</strong> Noviembre 2025 | <strong>Asignatura:</strong> MDS</p>
+        </section>
+
+        <section>
+            <img src="img/image2.png" alt="Terminal de Linux" class="imagen-detalle">
+
+            <h2>Descripción del Script</h2>
+            <p>
+                HoloDashboard Lite es un panel tipo dashboard orientado a la gestión y visualización de proyectos dentro de un portfolio personal. 
+                El objetivo principal del proyecto es ofrecer una interfaz clara, interactiva y funcional, inspirada en interfaces de aplicaciones modernas
+            </p>
+            <p>
+                El script lee un archivo `.csv` que contiene nombres, departamentos y contraseñas temporales. Automáticamente crea el usuario,
+                le asigna su grupo correspondiente y configura una carpeta personal con los permisos adecuados (chmod/chown).
+            </p>
+
+            <h3>Fragmento de código destacado:</h3>
+            <div style="background-color: #1e1e1e; color: #dcdcdc; padding: 15px; border-radius: 5px; font-family: 'Courier New', monospace; overflow-x: auto;">
+                const searchInput = document.querySelector("#searchInput"); <br>
+                const projectCards = document.querySelectorAll(".project-card"); <br>
+                searchInput.addEventListener("input", () => { <br>
+                &nbsp;&nbsp;const query = searchInput.value.toLowerCase(); <br>
+                &nbsp;&nbsp;projectCards.forEach(card => { <br>
+                &nbsp;&nbsp;&nbsp;const text = card.innerText.toLowerCase(); <br>
+                &nbsp;&nbsp;&nbsp;if (text.includes(query)) { <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;card.style.display = "block"; <br>
+                &nbsp;&nbsp;&nbsp;} else { <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;card.style.display = "none"; <br>
+                &nbsp;&nbsp;&nbsp;} <br>
+                &nbsp;&nbsp;}); <br>
+                }); <br>
+            </div>
+
+            <br>
+            <h3>Retos superados:</h3>
+            <ul>
+                <li>HoloDashboard Lite es un panel tipo dashboard orientado a la gestión y visualización de proyectos dentro de un portfolio personal. El objetivo principal del proyecto es ofrecer una interfaz clara, interactiva y funcional, inspirada en interfaces de aplicaciones modernas.</li>
+                <li>Otro reto importante fue implementar un sistema de cambio de tema que afectara a múltiples estilos del sitio.</li>
+                <li>El dashboard debía funcionar correctamente en dispositivos móviles y pantallas grandes.</li>
+            </ul>
+            
+            <br><br>
+            <a href="proyectos.html" class="boton">&larr; Volver a todos los proyectos</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="year"></span> - Desarrollado por Juan Carlos Rodriguez</p>
+        <div class="socials">
+            <a href="#">GitHub</a> | <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
